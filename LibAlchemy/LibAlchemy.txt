@@ -1,0 +1,12 @@
+## Title: LibAlchemy
+## Author: Hyperioxes
+## APIVersion: 101051 101052
+## Version: 2.7
+## AddOnVersion: 27
+## IsLibrary: true
+## DependsOn: LibPrice>=70530
+## OptionalDependsOn: LibDebugLogger DebugLogViewer
+
+Init.lua
+LibAlchemy.lua
+LibAlchemy_Database.lua
